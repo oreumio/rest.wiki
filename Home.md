@@ -26,8 +26,8 @@
 
 사용자간 파일, 일정 등의 리소스 공유 기능을 제공합니다.
 
-[[API 서버의 실행 방법|server-start]]
-[[사용자 관리 방법|user management]]
+* [[API 서버의 실행 방법|server-start]]
+* [[API 사용자 관리 방법|user management]]
 
 ## 사용자 API 스펙
 
