@@ -1,9 +1,5 @@
 # OreumIO James REST API
 
-[GitHub](https://github.com/)
-
-[[my internal link|internal-ref]]
-
 이 프로젝트는 오름아이오 메일 서버의 서비스를 RESTful API로 제공하는 것을 목표로 합니다.
 
 이 API 사용자에는 시스템 관리자, 고객, 그룹 관리자, 보통 사용자가 있습니다.
@@ -13,6 +9,9 @@
 고객용 API는 고객 서비스를 위한 애플리케이션이 사용합니다.
 
 시스템 관리자용 API는 시스템 관리자용 애플리케이션이 사용합니다.
+
+[[API 서버의 실행 방법|server-start]]
+
 
 ## 오름아이오 메일 서버
 오름 아이오 메일 서버는 다음과 같은 기능을 제공합니다.
