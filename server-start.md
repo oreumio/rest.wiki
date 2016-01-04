@@ -7,9 +7,7 @@ War 로 패키징 되어 있는 파일을 사용하여 실행하면 됩니다.
 
 ※ 전제조건으로 RDBMS와 MQ(ActiveMQ) 를 실행시켜야 합니다.
 
--- 참고: Apache ActiveMQ(v 5.12.0) 실행
-
-[ActiveMQ](http://activemq.apache.org) 사이트에서 실행파일을 다운받아서 실행합니다.
+[ActiveMQ](http://activemq.apache.org/activemq-5121-release.html) 다운로드 페이지에서 바이너리 파일을 다운받아서 실행합니다.
 
     $ bin/activemq start
 
