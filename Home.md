@@ -33,6 +33,10 @@ create 로 되어 있는 hibernate.hbm2ddl.auto 속성을 살려서 기동하면
 
 ※ 두 번째 실행할 때는 hibernate.hbm2ddl.auto 속성을 코멘트로 만들어야 데이터베이스 초기화를 막을 수 있습니다.
 
+        <properties>
+            <!-- property name="hibernate.hbm2ddl.auto" value="create"/ -->
+        </properties>
+
 ### 서버 로깅 설정
 
 WEB-INF/classes/logback.xml
@@ -49,6 +53,16 @@ WEB-INF/classes/logback.xml
 META-INF/spring/security-spring.xml
 
 user-service 엘러먼트의 user 엘러먼트의 내용을 변경하거나, 엘러먼트를 추가 또는 삭제하면 됩니다.
+
+    <authentication-manager alias="authenticationManager">
+        <authentication-provider>
+            <user-service>
+                <user name="sa@localhost:8083" password="letmein" authorities="ROLE_SA" />
+            </user-service>
+        </authentication-provider>
+
+        <authentication-provider user-service-ref="myUserDetailsService"/>
+    </authentication-manager>
 
 ## 고객, 그룹, 보통 사용자 추가
 
