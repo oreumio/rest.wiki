@@ -11,6 +11,12 @@ War 로 패키징 되어 있는 파일을 사용하여 실행하면 됩니다.
 
     $ bin/activemq start
 
+### ActiveMQ 접속 설정
+
+WEB-INF/classes/activemq-standalone.properties
+
+※ 같은 노드에서 운용되는 경우, 설정을 변경할 필요가 없습니다.
+
 ### 데이터베이스 접속 설정
 
 WEB-INF/classes/james-database.properties: 데이터베이스 접속 정보
