@@ -1,6 +1,4 @@
-# rest
-
-OreumIO James REST API
+# OreumIO James REST API
 
 메일 서버의 서비스를 RESTful API로 제공하는 것을 목표로 합니다.
 
@@ -9,7 +7,7 @@ OreumIO James REST API
 일반적인 클라이언트는 그룹관리자와 보통사용자를 위한 API 만 사용합니다.
 시스템 관리자와 고객은 개발용으로 제공합니다.
 
-- 서버의 실행 방법
+## 서버의 실행 방법
 
 War 로 패키징 되어 있는 파일을 사용하여 실행하면 됩니다.
 
@@ -21,13 +19,13 @@ War 로 패키징 되어 있는 파일을 사용하여 실행하면 됩니다.
 
 activemq.apache.org 에서 실행파일을 다운받아서 실행합니다.
 
-$ bin/activemq start
+    $ bin/activemq start
 
--- 데이터베이스 설정
+### 데이터베이스 접속 설정
 
 WEB-INF/classes/james-database.properties: 데이터베이스 접속 정보
 
--- 데이터베이스 초기화
+### 데이터베이스 초기화
 
 WEB-INF/classes/META-INF/persistence.xml: JPA 영속성 설정
 
@@ -35,37 +33,37 @@ create 로 되어 있는 hibernate.hbm2ddl.auto 속성을 살려서 기동하면
 
 ※ 두 번째 실행할 때는 hibernate.hbm2ddl.auto 속성을 코멘트로 만들어야 데이터베이스 초기화를 막을 수 있습니다.
 
--- 서버 로깅 설정
+### 서버 로깅 설정
 
 WEB-INF/classes/logback.xml
 
-- 사용자 API 스펙
+## 사용자 API 스펙
 
--- 시스템 사용자의 API: swagger-system.yaml 참조
--- 고객 사용자의 API: swagger-client.yaml 참조
--- 그룹 관리자 사용자의 API: swagger-groupadmin.yaml 참조
--- 보통 사용자의 API: swagger-user.yaml 참조
+- 시스템 사용자의 API: swagger-system.yaml 참조
+- 고객 사용자의 API: swagger-client.yaml 참조
+- 그룹 관리자 사용자의 API: swagger-groupadmin.yaml 참조
+- 보통 사용자의 API: swagger-user.yaml 참조
 
-- 시스템 사용자 설정
+## 시스템 사용자 설정
 
 META-INF/spring/security-spring.xml
 
 user-service 엘러먼트의 user 엘러먼트의 내용을 변경하거나, 엘러먼트를 추가 또는 삭제하면 됩니다.
 
-- 고객, 그룹, 보통 사용자 추가
+## 고객, 그룹, 보통 사용자 추가
 
 샘플인 index.jsp 의 내용을 참고
 
-- 메일 보내기
+## 메일 보내기
 
 샘플인 send.jsp 의 내용을 참고
 
-- 파일 업로드
+## 파일 업로드
 
 샘플인 upload.jsp 의 내용을 참고
 
 
-보통 사용자의 기능:
+## 보통 사용자의 기능
  패스워드 변경
 
  메일 보내기:
