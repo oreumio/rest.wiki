@@ -39,10 +39,10 @@
 
 ## 사용자 API 스펙
 
-- 시스템 사용자의 API: swagger-system.yaml 참조 
-- 고객 사용자의 API: swagger-client.yaml 참조 https://github.com/oreumio/rest/blob/master/swagger-client.yaml
-- 그룹 관리자 사용자의 API: swagger-groupadmin.yaml 참조
-- 보통 사용자의 API: swagger-user.yaml 참조
+- 시스템 사용자의 API: https://github.com/oreumio/rest/blob/master/swagger-system.yaml 참조
+- 고객 사용자의 API: https://github.com/oreumio/rest/blob/master/swagger-client.yaml 참조
+- 그룹 관리자 사용자의 API: https://github.com/oreumio/rest/blob/master/swagger-groupadmin.yaml 참조
+- 보통 사용자의 API: https://github.com/oreumio/rest/blob/master/swagger-user.yaml 참조
 
 ## 보통 사용자의 기능
  패스워드 변경
