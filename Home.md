@@ -29,12 +29,6 @@
 * [[API 서버의 실행 방법|server-start]]
 * [[API 사용자 관리 방법|user management]]
 
-## 사용자 API 스펙
-
-- 시스템 사용자의 API: swagger-system.yaml 참조
-- 고객 사용자의 API: swagger-client.yaml 참조
-- 그룹 관리자 사용자의 API: swagger-groupadmin.yaml 참조
-- 보통 사용자의 API: swagger-user.yaml 참조
 ## 메일 보내기
 
 샘플인 send.jsp 의 내용을 참고
@@ -43,6 +37,12 @@
 
 샘플인 upload.jsp 의 내용을 참고
 
+## 사용자 API 스펙
+
+- 시스템 사용자의 API: swagger-system.yaml 참조
+- 고객 사용자의 API: swagger-client.yaml 참조
+- 그룹 관리자 사용자의 API: swagger-groupadmin.yaml 참조
+- 보통 사용자의 API: swagger-user.yaml 참조
 
 ## 보통 사용자의 기능
  패스워드 변경
