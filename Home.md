@@ -29,11 +29,11 @@
 * [[API 서버의 실행 방법|server-start]]
 * [[API 사용자 관리 방법|user management]]
 
-## 메일 보내기
+## 메일 보내기 API 사용례
 
 샘플인 send.jsp 의 내용을 참고
 
-## 파일 업로드
+## 파일 업로드 API 사용례
 
 샘플인 upload.jsp 의 내용을 참고
 
