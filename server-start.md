@@ -1,5 +1,5 @@
 
-## 서버의 실행 방법
+## 오름아이오 API 서버의 실행 방법
 
 War 로 패키징 되어 있는 파일을 사용하여 실행하면 됩니다.
 
@@ -9,7 +9,7 @@ War 로 패키징 되어 있는 파일을 사용하여 실행하면 됩니다.
 
 -- 참고: Apache ActiveMQ(v 5.12.0) 실행
 
-activemq.apache.org 에서 실행파일을 다운받아서 실행합니다.
+[ActiveMQ](http://activemq.apache.org) 사이트에서 실행파일을 다운받아서 실행합니다.
 
     $ bin/activemq start
 
